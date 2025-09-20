@@ -1,0 +1,5 @@
+epv:
+  client:
+    pfx:
+      path: certs/epv-client.pfx
+      password: ${EPV_CLIENT_PFX_PASSWORD}
